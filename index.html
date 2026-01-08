@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Management System</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main_container">
+        <!-- head -->
+         <div class="head">
+            <h1>Products management system</h1>
+            <h3 id="Welcome" ></h2>
+            <p id='offer'></p>
+            <p id="timer"></p>
+            
+         </div>
+         
+
+         <div class="inputs">
+            <input id="pro_name" type="text" placeholder="product name....">
+            
+            <input  id="price" type="number" placeholder="price...">
+              
+            
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category..." id="category">
+            <button id="submit">Create a Product</button>
+
+
+         </div>
+
+         <div class="outputs">
+            <div class="searchBlock">
+                <input type="text" id="search" placeholder="search...">
+                <div id="btnSearch">
+                    <button id="searchByName" onclick="getSearchMood(this.id)">Search By Product Name</button>
+                    <button id="searchByCategory" onclick="getSearchMood(this.id)">Search By Category Name</button>
+                </div>
+
+
+            </div>
+
+         </div>
+
+         <div id="deleteAll">
+
+         </div>
+          
+             <h2 id="head2">System Data</h2>
+         <table>
+            <tr>
+                <th>id</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Category</th>
+                <th>Update</th>
+                <th>Delete</th>
+                <th>Add To Cart</th>
+            </tr>
+           <hr>
+            <tbody id="tbody">
+
+
+         
+            </tbody>
+         </table>
+         
+
+         
+         <h2 id="head2">Cart</h2>
+           <table>
+            <tr>
+                <th>id</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Category</th>
+                <th>Undo</th>
+                <th>Confirm</th>
+
+            </tr>
+            <hr>
+            <tbody id="tbody_Buy">
+           
+
+
+         
+            </tbody>
+         </table>
+         <button onclick=" UndoLastDataAdded()">to delete last data you add to cart press here :</button>
+
+          
+          <h2 id="head2">Queue List</h2>
+           <table>
+            <tr>
+                <th>id</th>
+                <th>User Name</th>
+                <th>Name</th>
+                <th>Date</th>
+                
+            </tr>
+            <hr>
+            
+            <tbody id="tbody_queue">
+           
+
+
+         
+            </tbody>
+         </table>
+
+
+    </div>
+
+    
+
+    <script src="main.js"></script>
+</body>
+</html>
